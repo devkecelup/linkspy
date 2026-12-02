@@ -24,12 +24,12 @@
   </g>
 
   <text x="112" y="45" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="18" font-weight="800" fill="#fca5a5" letter-spacing="0.3">
-    PERINGATAN PENTING: GUNAKAN UNTUK KEBAIKAN &amp; TUJUAN ETIS
+    PERINGATAN KEAMANAN &amp; KEBIJAKAN PENGGUNAAN
   </text>
   <text x="112" y="70" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">
-    Perangkat lunak ini mengumpulkan telemetri sensitif (IP, geolokasi, ISP, model HP, GPU, &amp; baterai).
+    Perangkat lunak ini mengumpulkan telemetri klien sensitif (IP, geolokasi, ISP, model perangkat, GPU, &amp; baterai).
   </text>
   <text x="112" y="90" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">
-    Dilarang keras menyalahgunakan tools ini untuk stalking, doxxing, phishing, atau pelacakan tanpa izin.
+    Ditujukan khusus untuk riset keamanan, edukasi, dan pengujian resmi dengan izin eksplisit.
   </text>
 </svg>

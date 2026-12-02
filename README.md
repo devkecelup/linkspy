@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#peringatan-etika-dan-keamanan">Peringatan Etika</a> &bull;
+  <a href="#peringatan-keamanan-dan-kebijakan-penggunaan">Kebijakan Penggunaan</a> &bull;
   <a href="#fitur-utama">Fitur Utama</a> &bull;
   <a href="#arsitektur-sistem">Arsitektur</a> &bull;
   <a href="#instalasi-dan-cara-menjalankan">Instalasi</a> &bull;
@@ -17,31 +17,31 @@
 
 ---
 
-## <img src="./assets/icons/shield-alert.svg" width="20" height="20" align="absmiddle" alt="" /> Peringatan Etika dan Keamanan
+## <img src="./assets/icons/shield-alert.svg" width="20" height="20" align="absmiddle" alt="" /> Peringatan Keamanan dan Kebijakan Penggunaan
 
 <p align="center">
-  <img src="./assets/warning-ethics.svg" alt="Peringatan Etika dan Keamanan Penggunaan" width="100%" />
+  <img src="./assets/warning-ethics.svg" alt="Peringatan Keamanan dan Kebijakan Penggunaan" width="100%" />
 </p>
 
 > [!CAUTION]
-> **Tools ini memiliki kemampuan pelacakan tingkat lanjut dan berisiko tinggi apabila disalahgunakan.**
-> Pada saat tautan dibuka, halaman perantara (`GET /:code`) mengumpulkan alamat IP publik, perkiraan lokasi geografis dan ISP, model perangkat keras, renderer GPU melalui WebGL, status baterai, resolusi layar, zona waktu, tipe jaringan, serta User-Agent pengunjung. Gunakan perangkat lunak ini **hanya untuk kebaikan, pembelajaran, dan pengujian resmi yang sah**.
+> **Perangkat lunak ini memiliki kapabilitas pengumpulan telemetri klien tingkat lanjut dan berpotensi disalahgunakan.**
+> Saat tautan diakses, halaman perantara (`GET /:code`) mengumpulkan alamat IP publik, perkiraan lokasi geografis dan ISP, model perangkat keras, renderer GPU melalui WebGL, status baterai, resolusi layar, zona waktu, tipe jaringan, serta User-Agent pengunjung. Pemanfaatan repositori ini dibatasi secara ketat untuk riset keamanan, edukasi, dan pengujian berizin.
 
-### <img src="./assets/icons/check-circle.svg" width="18" height="18" align="absmiddle" alt="" /> Penggunaan yang Diperbolehkan (Untuk Kebaikan)
+### <img src="./assets/icons/check-circle.svg" width="18" height="18" align="absmiddle" alt="" /> Cakupan Penggunaan yang Sah
 
-* **Edukasi dan Riset Keamanan Siber:** Mempelajari bagaimana browser mengekspos metadata klien (User-Agent Client Hints, WebGL, Battery Status API) serta cara memitigasi kebocoran *fingerprinting*.
-* **Pengujian Keamanan dan Security Awareness Resmi:** Simulasi audit keamanan atau edukasi kesadaran siber kepada tim/organisasi dengan **persetujuan tertulis dan izin eksplisit** terlebih dahulu.
-* **Analitik dan Diagnostik Pribadi:** Menguji perilaku perangkat milik sendiri atau memantau statistik tautan internal secara transparan kepada pengguna yang mengaksesnya.
+* **Riset dan Edukasi Keamanan Siber:** Menganalisis mekanisme paparan metadata browser (User-Agent Client Hints, WebGL, Battery Status API) serta metode mitigasi *browser fingerprinting*.
+* **Pengujian Penetrasi dan Security Awareness Resmi:** Simulasi audit keamanan atau pelatihan kesadaran siber dalam lingkungan terkontrol dengan **persetujuan tertulis dan otorisasi resmi** dari pihak berwenang.
+* **Diagnostik dan Analitik Internal:** Pengujian kompatibilitas perangkat milik sendiri atau pemantauan trafik internal secara transparan terhadap pengguna.
 
-### <img src="./assets/icons/ban.svg" width="18" height="18" align="absmiddle" alt="" /> Larangan Keras (Jangan Dipakai untuk Hal Tidak Baik)
+### <img src="./assets/icons/ban.svg" width="18" height="18" align="absmiddle" alt="" /> Aktivitas yang Dilarang
 
-* **Dilarang keras** dipakai untuk *stalking*, *doxxing*, pengintaian diam-diam, pemerasan, pelecehan, atau pelacakan individu tanpa persetujuan yang sah.
-* **Dilarang keras** digunakan untuk *phishing*, *social engineering* yang menipu, penyebaran malware, atau penipuan digital dalam bentuk apa pun.
-* **Dilarang** menyebarkan tautan pelacak kepada pihak lain dengan tujuan merugikan privasi, keamanan, atau nama baik seseorang.
+* Pengintaian tanpa izin, *stalking*, *doxxing*, pelecehan, atau pengumpulan data pribadi individu tanpa persetujuan sah.
+* Kampanye *phishing*, *social engineering* yang menyesatkan, distribusi malware, pemerasan, atau tindakan penipuan digital.
+* Penyebaran tautan pelacak terhadap pihak ketiga dengan tujuan merugikan privasi, integritas sistem, maupun keamanan pihak lain.
 
 ### Penafian Tanggung Jawab (Disclaimer)
 
-Seluruh kode dalam repositori ini disediakan apa adanya (*as-is*) untuk tujuan edukasi dan pengembangan teknologi yang bertanggung jawab. Segala konsekuensi, penyalahgunaan, pelanggaran privasi, maupun dampak hukum (termasuk peraturan perlindungan data pribadi dan undang-undang kejahatan siber yang berlaku) sepenuhnya menjadi **tanggung jawab pribadi pengguna**. Jadilah pengguna teknologi yang bijak, amanah, dan bermanfaat bagi sesama.
+Seluruh kode sumber dalam repositori ini disediakan sebagaimana adanya (*as-is*) semata-mata untuk kepentingan edukasi dan penelitian teknis yang bertanggung jawab. Segala risiko, kerugian, pelanggaran privasi, serta konsekuensi hukum yang timbul akibat penyalahgunaan di luar ketentuan di atas sepenuhnya merupakan **tanggung jawab pengguna**. Pengembang tidak bertanggung jawab atas pemanfaatan perangkat lunak ini untuk tindakan yang melanggar hukum maupun etika profesional.
 
 ---
 
