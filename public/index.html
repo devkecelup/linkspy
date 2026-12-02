@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KilasLink - Pemendek URL & Pelacak Intelijen Klik Real-Time</title>
+  <meta name="description" content="Perpendek URL panjang dalam sekejap dengan pelacakan hardware, brand HP, sistem operasi, IP, dan lokasi real-time berestetika tinggi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%23ef4444%22><path d=%22M13 2L3 14h9l-1 8 10-12h-9l1-8z%22/></svg>">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="/" class="brand" id="brandLogo">
+          <div class="brand-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <span class="brand-text">Kilas<span>Link</span></span>
+        </a>
+        <div class="nav-links">
+          <a href="/" class="nav-link active" id="navHome">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Pemendek URL</span>
+          </a>
+          <a href="/admin.html" class="nav-link" id="navAdmin">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+            <span>Dashboard Analitik</span>
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-pill">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>URL Shortener & Pelacak Intelijen Cyber</span>
+      </div>
+      <h1 class="hero-title">Perpendek URL Panjang,<br><span class="gradient-text">Lacak Setiap Kliknya</span></h1>
+      <p class="hero-subtitle">
+        Buat tautan pendek rapi seperti <code>/aB3x</code> atau kode kustom. Pantau merek HP, ISP, lokasi kota, GPU, baterai, dan statistik klik secara otomatis.
+      </p>
+    </section>
+
+    <!-- Shortener Form Card -->
+    <section class="shortener-box">
+      <div class="glass-card glow">
+        <form id="shortenForm">
+          <div class="input-group">
+            <div class="main-input-wrapper">
+              <span class="input-icon">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </span>
+              <input 
+                type="text" 
+                id="longUrlInput" 
+                class="url-input" 
+                placeholder="Tempel tautan panjang di sini (contoh: https://youtube.com/watch?v=...)" 
+                required 
+                autocomplete="off"
+              >
+              <button type="submit" id="btnShorten" class="btn-primary">
+                <span>Perpendek Link</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </button>
+            </div>
+
+            <div class="custom-alias-section">
+              <label class="custom-toggle" for="customAliasToggle">
+                <input type="checkbox" id="customAliasToggle">
+                <span>Gunakan kode pendek kustom (opsional)</span>
+              </label>
+
+              <div class="alias-input-wrapper" id="aliasWrapper">
+                <span class="alias-prefix">/</span>
+                <input 
+                  type="text" 
+                  id="customCodeInput" 
+                  class="alias-input" 
+                  placeholder="contoh: promo-kamu" 
+                  maxlength="20"
+                >
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <!-- Result Card -->
+        <div id="resultCard" class="result-card">
+          <div class="result-header">
+            <div class="result-status">
+              <span></span> Shortlink Siap Digunakan!
+            </div>
+            <span style="font-size: 12px; color: #fca5a5; background: rgba(239,68,68,0.15); border: 1px solid rgba(239,68,68,0.3); padding: 4px 12px; border-radius: 20px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;" id="resultBadge">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Link Bersih & Pendek</span>
+            </span>
+          </div>
+
+          <div class="result-body">
+            <div class="short-url-display">
+              <a href="#" target="_blank" id="resultShortUrl" class="short-url-link"></a>
+              <div class="btn-action-group">
+                <button type="button" id="btnCopyShort" class="btn-primary" style="padding: 8px 16px; font-size: 13px;">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Salin Link Pendek</span>
+                </button>
+                <button type="button" id="btnCopyResult" class="btn-icon" title="Salin Link Direct / Tunnel">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                  <span>Link Direct</span>
+                </button>
+                <a href="#" target="_blank" id="btnOpenResult" class="btn-icon" style="text-decoration: none;">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>Buka</span>
+                </a>
+                <button type="button" id="btnShowQr" class="btn-icon">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                  <span>QR Code</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- QR Code Container -->
+            <div id="qrCodeContainer" style="display: none; text-align: center; padding: 20px; background: rgba(0,0,0,0.6); border-radius: 12px; border: 1px solid var(--border-color); margin-top: 10px;">
+              <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">Pindai QR Code untuk langsung mengakses shortlink:</p>
+              <img id="qrCodeImg" src="" alt="QR Code Shortlink" style="border-radius: 8px; border: 4px solid #ef4444; max-width: 150px; height: auto;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- History / Recent Shortlinks Table -->
+    <section>
+      <div class="glass-card">
+        <div class="section-header">
+          <div class="section-title">
+            <span style="color:#ef4444;display:flex;align-items:center;">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </span>
+            <span>Riwayat Shortlink</span>
+            <span class="badge-count" id="totalLinksBadge">0 Link</span>
+          </div>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="Cari kode atau URL...">
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="custom-table" id="linksTable">
+            <thead>
+              <tr>
+                <th>Shortlink</th>
+                <th>Target URL</th>
+                <th>Total Klik</th>
+                <th>Dibuat</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="linksTableBody">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+
+        <div id="emptyState" class="empty-state" style="display: none;">
+          <div class="empty-icon">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <p>Belum ada shortlink yang dibuat. Tempel tautan di atas untuk mulai membuat!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- History / Track Details Modal -->
+  <div class="modal-overlay" id="historyModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">Hasil Pelacakan Intelijen</h3>
+        <button type="button" class="btn-close" onclick="closeHistoryModal()" aria-label="Tutup Modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Dynamically injected -->
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+  <script>
+    let allLinksData = [];
+    let currentCreatedShortUrl = '';
+
+    function buildShortUrl(code) {
+      return window.location.origin + '/' + code;
+    }
+
+    // Elements
+    const shortenForm = document.getElementById('shortenForm');
+    const longUrlInput = document.getElementById('longUrlInput');
+    const customAliasToggle = document.getElementById('customAliasToggle');
+    const aliasWrapper = document.getElementById('aliasWrapper');
+    const customCodeInput = document.getElementById('customCodeInput');
+    const btnShorten = document.getElementById('btnShorten');
+    const resultCard = document.getElementById('resultCard');
+    const resultShortUrl = document.getElementById('resultShortUrl');
+    const btnCopyResult = document.getElementById('btnCopyResult');
+    const btnOpenResult = document.getElementById('btnOpenResult');
+    const btnShowQr = document.getElementById('btnShowQr');
+    const qrCodeContainer = document.getElementById('qrCodeContainer');
+    const qrCodeImg = document.getElementById('qrCodeImg');
+    const linksTableBody = document.getElementById('linksTableBody');
+    const totalLinksBadge = document.getElementById('totalLinksBadge');
+    const emptyState = document.getElementById('emptyState');
+    const searchInput = document.getElementById('searchInput');
+
+    // Toggle custom alias input
+    customAliasToggle.addEventListener('change', () => {
+      if (customAliasToggle.checked) {
+        aliasWrapper.classList.add('show');
+        customCodeInput.focus();
+      } else {
+        aliasWrapper.classList.remove('show');
+        customCodeInput.value = '';
+      }
+    });
+
+    // Handle Form Submit
+    shortenForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const url = longUrlInput.value.trim();
+      if (!url) return;
+
+      const customCode = customAliasToggle.checked ? customCodeInput.value.trim() : null;
+
+      btnShorten.disabled = true;
+      btnShorten.innerHTML = `<span>Memproses...</span>`;
+
+      try {
+        const response = await fetch('/api/shorten', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url, customCode })
+        });
+
+        const result = await response.json();
+
+        if (!result.success) {
+          showToast(result.error || 'Gagal memendekkan tautan.', 'error');
+          return;
+        }
+
+        const link = result.data;
+        const directUrl = link.short_url || buildShortUrl(link.code);
+        const cleanShortUrl = link.external_short_url || link.display_url || directUrl;
+        currentCreatedShortUrl = cleanShortUrl;
+        window.currentDirectUrl = directUrl;
+
+        // Display in result card
+        resultShortUrl.href = cleanShortUrl;
+        resultShortUrl.textContent = cleanShortUrl;
+        btnOpenResult.href = cleanShortUrl;
+        resultCard.classList.add('active');
+        qrCodeContainer.style.display = 'none';
+
+        // Set QR code url
+        qrCodeImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(cleanShortUrl)}`;
+
+        showToast('Shortlink berhasil dibuat! Link pendek siap dibagikan.', 'success');
+        longUrlInput.value = '';
+        customCodeInput.value = '';
+        if (customAliasToggle.checked) {
+          customAliasToggle.checked = false;
+          aliasWrapper.classList.remove('show');
+        }
+
+        // Reload history
+        fetchLinks();
+      } catch (err) {
+        showToast('Terjadi kesalahan jaringan.', 'error');
+      } finally {
+        btnShorten.disabled = false;
+        btnShorten.innerHTML = `<span>Perpendek Link</span>${SVG_ICONS.lightning}`;
+      }
+    });
+
+    // Copy Short Link
+    const btnCopyShort = document.getElementById('btnCopyShort');
+    btnCopyShort.addEventListener('click', () => {
+      if (currentCreatedShortUrl) copyToClipboard(currentCreatedShortUrl, btnCopyShort);
+    });
+
+    // Copy Direct / Tunnel Link
+    btnCopyResult.addEventListener('click', () => {
+      const urlToCopy = window.currentDirectUrl || currentCreatedShortUrl;
+      if (urlToCopy) copyToClipboard(urlToCopy, btnCopyResult);
+    });
+
+    // Toggle QR Code
+    btnShowQr.addEventListener('click', () => {
+      qrCodeContainer.style.display = (qrCodeContainer.style.display === 'none') ? 'block' : 'none';
+    });
+
+    // Fetch All Links
+    async function fetchLinks() {
+      try {
+        const res = await fetch('/api/links');
+        const json = await res.json();
+        if (json.success) {
+          allLinksData = json.data;
+          renderTable(allLinksData);
+        }
+      } catch (err) {
+        console.error('Failed to load links:', err);
+      }
+    }
+
+    // Render Table
+    function renderTable(links) {
+      totalLinksBadge.textContent = `${links.length} Link`;
+
+      if (links.length === 0) {
+        linksTableBody.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      linksTableBody.innerHTML = links.map(link => {
+        const directUrl = link.short_url || buildShortUrl(link.code);
+        const cleanUrl = link.external_short_url || link.display_url || directUrl;
+        return `
+        <tr>
+          <td>
+            <div>
+              <a href="${cleanUrl}" target="_blank" class="code-badge" style="text-decoration: none; font-size: 13px; display: inline-flex; align-items: center; gap: 5px;">
+                <span>${cleanUrl}</span>
+                ${SVG_ICONS.external}
+              </a>
+              <div style="font-size: 11px; color: var(--text-muted); margin-top: 4px;">Kode: /${link.code}</div>
+            </div>
+          </td>
+          <td>
+            <div class="target-url-cell" title="${link.original_url}">
+              <a href="${link.original_url}" target="_blank" rel="noopener noreferrer">
+                ${link.original_url}
+              </a>
+            </div>
+          </td>
+          <td>
+            <span class="click-counter ${link.clicks > 0 ? 'active' : 'zero'}">
+              ${SVG_ICONS.eye}
+              <span>${link.clicks}</span>
+            </span>
+          </td>
+          <td style="color: var(--text-muted); font-size: 13px;">
+            ${formatDate(link.created_at)}
+          </td>
+          <td>
+            <div class="action-buttons">
+              <button class="btn-table" onclick="copyToClipboard('${cleanUrl}', this)" title="Salin Link Pendek" style="color:#fca5a5;border-color:rgba(239,68,68,0.3);">
+                ${SVG_ICONS.copy}
+                <span>Salin</span>
+              </button>
+              <button class="btn-table" onclick="openHistoryModal('${link.code}')" title="Lihat Detail Intelijen">
+                ${SVG_ICONS.chart}
+                <span>Detail</span>
+              </button>
+              <button class="btn-table danger" onclick="handleDelete('${link.code}', fetchLinks)" title="Hapus Shortlink">
+                ${SVG_ICONS.trash}
+              </button>
+            </div>
+          </td>
+        </tr>
+      `;
+      }).join('');
+    }
+
+    // Search filter
+    searchInput.addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase().trim();
+      const filtered = allLinksData.filter(item => 
+        item.code.toLowerCase().includes(q) || 
+        item.original_url.toLowerCase().includes(q)
+      );
+      renderTable(filtered);
+    });
+
+    // Initial load
+    fetchLinks();
+  </script>
+</body>
+</html>

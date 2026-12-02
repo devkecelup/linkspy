@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="KilasLink LinkSpy Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080b"/>
+      <stop offset="55%" stop-color="#0d1018"/>
+      <stop offset="100%" stop-color="#190a0e"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff385c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <radialGradient id="glowRed" cx="82%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="220" rx="18" fill="url(#bgGrad)"/>
+  <rect width="880" height="220" rx="18" fill="url(#grid)"/>
+  <rect width="880" height="220" rx="18" fill="url(#glowRed)"/>
+  <rect width="880" height="220" rx="18" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="878" height="218" rx="17" fill="none" stroke="#ef4444" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Left Shield + Bolt Icon Card -->
+  <rect x="38" y="44" width="84" height="84" rx="20" fill="#131620" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M80 58 L104 68 V85 C104 100 94 111 80 116 C66 111 56 100 56 85 V68 Z" fill="url(#redGrad)" fill-opacity="0.16" stroke="#ef4444" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M82 70 L71 87 H80 L78 102 L90 84 H81 Z" fill="#ef4444"/>
+
+  <!-- Title & Subtitle -->
+  <text x="144" y="76" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Kilas<tspan fill="#ef4444">Link</tspan>
+    <tspan font-size="18" font-weight="600" fill="#64748b"> // LinkSpy</tspan>
+  </text>
+  <text x="144" y="108" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="16" font-weight="500" fill="#94a3b8">
+    URL Shortener, Device Fingerprinting &amp; Real-Time Click Telemetry Engine
+  </text>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(144, 134)" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="90" height="28" rx="14" fill="#141824" stroke="#ef4444" stroke-opacity="0.35"/>
+    <circle cx="15" cy="14" r="3.5" fill="#10b981"/>
+    <text x="26" y="18" fill="#e2e8f0">Node.js</text>
+
+    <rect x="102" y="0" width="102" height="28" rx="14" fill="#141824" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="117" cy="14" r="3.5" fill="#38bdf8"/>
+    <text x="128" y="18" fill="#e2e8f0">Express 5</text>
+
+    <rect x="216" y="0" width="114" height="28" rx="14" fill="#141824" stroke="#f59e0b" stroke-opacity="0.35"/>
+    <circle cx="231" cy="14" r="3.5" fill="#f59e0b"/>
+    <text x="242" y="18" fill="#e2e8f0">SQLite WAL</text>
+
+    <rect x="342" y="0" width="146" height="28" rx="14" fill="#141824" stroke="#ef4444" stroke-opacity="0.35"/>
+    <circle cx="357" cy="14" r="3.5" fill="#ef4444"/>
+    <text x="368" y="18" fill="#e2e8f0">Cloudflare Tunnel</text>
+  </g>
+
+  <!-- Right Decorative Radar Graphic -->
+  <g transform="translate(765, 110)" opacity="0.85">
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#ef4444" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#ef4444" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="-68" y1="0" x2="68" y2="0" stroke="#ef4444" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="0" y1="-68" x2="0" y2="68" stroke="#ef4444" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="0" cy="0" r="5" fill="#ef4444"/>
+    <circle cx="30" cy="-24" r="3.5" fill="#38bdf8"/>
+    <circle cx="-22" cy="18" r="3" fill="#10b981"/>
+  </g>
+</svg>

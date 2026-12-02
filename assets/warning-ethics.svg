@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112" role="img" aria-label="Peringatan Etika dan Keamanan Penggunaan">
+  <defs>
+    <linearGradient id="warnBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f0a0e"/>
+      <stop offset="50%" stop-color="#14090d"/>
+      <stop offset="100%" stop-color="#1a0d08"/>
+    </linearGradient>
+    <linearGradient id="warnAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="112" rx="14" fill="url(#warnBg)"/>
+  <rect x="1" y="1" width="878" height="110" rx="13" fill="none" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="1" y="14" width="5" height="84" rx="2.5" fill="url(#warnAccent)"/>
+
+  <!-- Warning Triangle Icon -->
+  <g transform="translate(32, 26)">
+    <rect x="0" y="0" width="60" height="60" rx="14" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-opacity="0.45"/>
+    <path d="M30 14 L48 45 H12 Z" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="30" y1="25" x2="30" y2="35" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="30" cy="40" r="1.7" fill="#ef4444"/>
+  </g>
+
+  <text x="112" y="45" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="18" font-weight="800" fill="#fca5a5" letter-spacing="0.3">
+    PERINGATAN PENTING: GUNAKAN UNTUK KEBAIKAN &amp; TUJUAN ETIS
+  </text>
+  <text x="112" y="70" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0">
+    Perangkat lunak ini mengumpulkan telemetri sensitif (IP, geolokasi, ISP, model HP, GPU, &amp; baterai).
+  </text>
+  <text x="112" y="90" font-family="Segoe UI, Plus Jakarta Sans, system-ui, sans-serif" font-size="13" font-weight="500" fill="#94a3b8">
+    Dilarang keras menyalahgunakan tools ini untuk stalking, doxxing, phishing, atau pelacakan tanpa izin.
+  </text>
+</svg>
